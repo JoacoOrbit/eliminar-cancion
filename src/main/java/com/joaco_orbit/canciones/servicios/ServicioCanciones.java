@@ -41,4 +41,8 @@ public class ServicioCanciones {
     public Cancion editarCancion(Cancion cancion){
         return this.repositorioCanciones.save(cancion);
     }
+
+    public void eliminaCancion(Long idCancion){
+        this.repositorioCanciones.deleteById(idCancion);
+    }
 }

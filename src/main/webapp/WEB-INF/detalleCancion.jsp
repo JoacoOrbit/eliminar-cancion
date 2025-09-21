@@ -14,9 +14,15 @@
     <p>Álbum: ${cancion.album}</p>
     <p>Género: ${cancion.genero}</p>
     <p>Idioma: ${cancion.idioma}</p>
-    <form method="GET" action="/canciones/formulario/editar/${idCancion}">
+    <form method="GET" action="/canciones/formulario/editar/${cancion.id}">
         <button>
             Editar cancion
+        </button>
+    </form>
+    <form method="POST" action="/canciones/eliminar/${cancion.id}">
+        <input type="hidden" name="_method" value="DELETE">
+        <button style="background-color: red; color: white;">
+            Borrar cancion
         </button>
     </form>
     <a href="/canciones">volver</a>
